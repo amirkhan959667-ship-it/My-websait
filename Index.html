@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aamir - Personal Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin:            padding: 0;
+          .profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 25xxx
+    border: 5px solid white;
+          }
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7ff;
+            color: #222;
+            text-align: center;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        .hero {
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #dbeafe, #ede9fe);
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        section {
+            padding: 45px 20px;
+        }
+
+        .card {
+            background: white;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #00000015;
+        }
+
+        footer {
+            background: #111827;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Aamir</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h2>Welcome 👋</h2>
+        <p>Welcome to my personal website.</p>
+        <button onclick="alert('Welcome to my website!')">
+          <img src="aamir.jpg" alt="Aamir" class="profile-photo">
+            Click 
+        </button>
+    </div>
+
+    <section id="about">
+        <div class="card">
+            <h2>About Me 👤</h2>
+            <br>
+            <p>
+                मेरा नाम Aamir है। यह मेरी personal website है।
+                यहाँ मैं अपने बारे में जानकारी शेयर करूँगा।
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="card">
+            <h2>Contact 📞</h2>
+            <br>
+            <p>आप मुझसे यहाँ संपर्क कर सकते हैं।</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Aamir. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
